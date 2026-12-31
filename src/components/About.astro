@@ -1,0 +1,26 @@
+---
+import { Image } from 'astro:assets';
+import nick from '../assets/nick/nick-portrait.png';
+import { phoneHref } from '../site';
+---
+<section class="about" id="about">
+  <div class="about__inner wrap">
+    <div class="about__copy">
+      <h2>Hi, I'm Nick</h2>
+      <p class="lead">
+        I'm a plumber, and drains are what I do. Most of my day is spent under sinks and over shower drains, and I film a lot of it so you can see what's really going on in your pipes.
+      </p>
+      <p class="lead">
+        If yours is slow, gurgling or not moving at all, tell me what it's doing and I'll take it from there.
+      </p>
+      <a class="button button--outline wide-only" href={phoneHref}>Call Nick</a>
+    </div>
+    <Image
+      class="about__nick"
+      src={nick}
+      alt="Cartoon of Nick smiling with his arms crossed"
+      widths={[290, 375, 580, 750]}
+      sizes="(min-width: 900px) 375px, 290px"
+    />
+  </div>
+</section>

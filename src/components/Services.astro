@@ -1,0 +1,40 @@
+---
+import kitchen from '../assets/services/kitchen-sink.svg?url';
+import bathroom from '../assets/services/bathroom-sink.svg?url';
+import shower from '../assets/services/shower.svg?url';
+import bathtub from '../assets/services/bathtub.svg?url';
+import toilet from '../assets/services/toilet.svg?url';
+import laundry from '../assets/services/laundry.svg?url';
+
+// `short` is the phone version of `text`.
+const services = [
+  { name: 'Kitchen sinks', icon: kitchen, text: 'Grease, food scraps and standing water, with or without a disposal.', short: 'Grease, food scraps and standing water.' },
+  { name: 'Bathroom sinks', icon: bathroom, text: 'Hair and soap in the trap, stuck pop-up stoppers, slow draining.', short: 'Hair and soap in the trap, stuck stoppers.' },
+  { name: 'Showers', icon: shower, text: 'Water pooling around your feet and drains that gurgle.', short: 'Water pooling around your feet.' },
+  { name: 'Bathtubs', icon: bathtub, text: 'Tubs that take all night to empty, and clogged overflows.', short: 'Tubs that take all night to empty.' },
+  { name: 'Toilets', icon: toilet, text: "Clogs the plunger can't fix, and bowls that fill too high.", short: "Clogs the plunger can't fix." },
+  { name: 'Laundry drains', icon: laundry, text: 'Washer pipes that back up or spill over when it empties.', short: 'Washer pipes that back up or spill over.' },
+];
+---
+<section class="services" id="services">
+  <div class="wrap">
+    <div class="split-head">
+      <h2>Every drain <br class="wide-only" />inside the house</h2>
+      <p class="lead wide-only">
+        They all end up in the same pipe. When one backs up, Nick finds out where it's stuck and gets it moving again.
+      </p>
+    </div>
+    <ul class="services__list">
+      {services.map(({ name, icon, text, short }) => (
+        <li class="service">
+          <div class="service__copy">
+            <h3>{name}</h3>
+            <p class="wide-only">{text}</p>
+            <p class="narrow-only">{short}</p>
+          </div>
+          <img class="service__icon" src={icon} alt="" width="200" height="150" />
+        </li>
+      ))}
+    </ul>
+  </div>
+</section>

@@ -1,0 +1,27 @@
+---
+import '@fontsource/paytone-one/latin-400.css';
+import '@fontsource-variable/albert-sans/wght.css';
+import '../styles/global.css';
+import { site } from '../site';
+const title = `${site.name} | Every drain inside the house`;
+const url = new URL(Astro.url.pathname, Astro.site);
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="description" content={site.description} />
+    <link rel="canonical" href={url} />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={site.description} />
+    <meta property="og:url" content={url} />
+    <meta name="theme-color" content="#a9dcc6" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  </head>
+  <body>
+    <slot />
+  </body>
+</html>

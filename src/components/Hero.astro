@@ -1,0 +1,38 @@
+---
+import { Image } from 'astro:assets';
+import nick from '../assets/nick/nick-hero.png';
+import Logo from './Logo.astro';
+import { phoneHref, phoneText } from '../site';
+---
+<header class="hero" id="top">
+  <div class="hero__bar wrap">
+    <Logo />
+    <nav aria-label="Main">
+      <a class="nav-link" href="#services">Services</a>
+      <a class="nav-link" href="#videos">Videos</a>
+      <a class="nav-link" href="#about">About Nick</a>
+      <a class="button button--outline nav-call" href={phoneHref}><span>Call<span class="wide-only"> Nick</span></span></a>
+    </nav>
+  </div>
+  <div class="hero__copy wrap">
+    <h1>Slow drain?<br />Nick's on it.</h1>
+  </div>
+  <Image
+    class="hero__nick"
+    src={nick}
+    alt="Cartoon of Nick in a black hoodie, a red pipe wrench over his shoulder and a drain snake in his hand"
+    widths={[290, 500, 580, 1000]}
+    sizes="(min-width: 900px) min(35vw, 500px), 290px"
+    loading="eager"
+    fetchpriority="high"
+  />
+  <div class="hero__intro">
+    <p class="lead">
+      Nick is a plumber who works on the drains inside your house<span class="wide-only">: sinks, showers, tubs, toilets and laundry</span>. Watch how he does it, then give him a call.
+    </p>
+    <div class="hero__actions">
+      <a class="button" href={phoneHref}>Call {phoneText}</a>
+      <a class="button button--outline" href="#videos">Watch his videos</a>
+    </div>
+  </div>
+</header>

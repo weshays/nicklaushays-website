@@ -1,0 +1,63 @@
+---
+import { phoneText, site } from '../site';
+const drains = ['Kitchen sink', 'Bathroom sink', 'Shower', 'Bathtub', 'Toilet', 'Laundry', 'Not sure'];
+---
+<section class="contact" id="contact">
+  <div class="contact__inner wrap">
+    <div class="contact__copy">
+      <h2>What's <br class="wide-only" />backing up?</h2>
+      <p class="lead">Call or text Nick, or send him the details and he'll get back to you.</p>
+      <p class="contact__phone">
+        {site.phone ? <a href={`tel:${site.phone.replace(/[^\d+]/g, '')}`}>{phoneText}</a> : phoneText}
+      </p>
+      <p class="contact__area">{site.areaAndHours ?? 'Service area and hours go here'}</p>
+    </div>
+
+    <!-- Netlify finds this form when it deploys and collects what people send. -->
+    <form class="form" name="contact" method="POST" data-netlify="true" netlify-honeypot="website">
+      <input type="hidden" name="form-name" value="contact" />
+      <p hidden><label>Leave this empty <input name="website" tabindex="-1" autocomplete="off" /></label></p>
+      <fieldset>
+        <legend>Which drain is it?</legend>
+        <div class="chips">
+          {drains.map((drain) => (
+            <label class="chip"><input type="radio" name="drain" value={drain} /><span>{drain}</span></label>
+          ))}
+        </div>
+      </fieldset>
+      <div class="form__row">
+        <label class="field">Your name<input name="name" autocomplete="name" required /></label>
+        <label class="field">Phone number<input name="phone" type="tel" autocomplete="tel" required /></label>
+      </div>
+      <label class="field">What's it doing?<textarea name="message"></textarea></label>
+      <button class="button">Send it to Nick</button>
+      <p class="form__status" role="status"></p>
+    </form>
+  </div>
+</section>
+
+<script>
+  const form = document.querySelector<HTMLFormElement>('.form')!;
+  const status = form.querySelector<HTMLElement>('.form__status')!;
+  const button = form.querySelector('button')!;
+
+  form.addEventListener('submit', async (event) => {
+    event.preventDefault();
+    button.disabled = true;
+    status.textContent = 'Sending...';
+    try {
+      const response = await fetch('/', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+        body: new URLSearchParams(new FormData(form) as unknown as Record<string, string>).toString(),
+      });
+      if (!response.ok) throw new Error(String(response.status));
+      form.reset();
+      status.textContent = "Got it. Nick will get back to you.";
+    } catch {
+      status.textContent = "That didn't go through. Please try again.";
+    } finally {
+      button.disabled = false;
+    }
+  });
+</script>

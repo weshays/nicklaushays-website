@@ -1,0 +1,8 @@
+---
+// A link to Nick's channel, or a "coming soon" button until there is one.
+interface Props { href: string | null; soon: string; class?: string }
+const { href, soon, class: className } = Astro.props;
+---
+{href
+  ? <a class={className} href={href} target="_blank" rel="noopener"><slot /></a>
+  : <button type="button" class={className} data-soon={soon}><slot /></button>}

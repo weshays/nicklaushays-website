@@ -1,0 +1,12 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="200" height="150" viewBox="0 0 200 150" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Icon/Laundry">
+<path id="Vector" d="M143.75 7.5H56.25C51.4175 7.5 47.5 11.4175 47.5 16.25V121.25C47.5 126.082 51.4175 130 56.25 130H143.75C148.582 130 152.5 126.082 152.5 121.25V16.25C152.5 11.4175 148.582 7.5 143.75 7.5Z" fill="white" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" stroke="#0A2621"/>
+<path id="Vector_2" d="M47.5 35H152.5" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" stroke="#0A2621"/>
+<path id="Vector_3" d="M65 26.25C67.7614 26.25 70 24.0114 70 21.25C70 18.4886 67.7614 16.25 65 16.25C62.2386 16.25 60 18.4886 60 21.25C60 24.0114 62.2386 26.25 65 26.25Z" fill="#CF2F25"/>
+<path id="Vector_4" d="M81.25 26.25C84.0114 26.25 86.25 24.0114 86.25 21.25C86.25 18.4886 84.0114 16.25 81.25 16.25C78.4886 16.25 76.25 18.4886 76.25 21.25C76.25 24.0114 78.4886 26.25 81.25 26.25Z" fill="#1D5FD1"/>
+<path id="Vector_5" d="M100 115C117.949 115 132.5 100.449 132.5 82.5C132.5 64.5507 117.949 50 100 50C82.0507 50 67.5 64.5507 67.5 82.5C67.5 100.449 82.0507 115 100 115Z" fill="#A9DCC6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" stroke="#0A2621"/>
+<path id="Vector_6" d="M70 85C76.6667 79.1667 83.3333 79.1667 90 85C96.6667 90.8333 103.333 90.8333 110 85C116.667 79.1667 123.333 79.1667 130 85C130 92.9565 126.839 100.587 121.213 106.213C115.587 111.839 107.956 115 100 115C92.0435 115 84.4129 111.839 78.7868 106.213C73.1607 100.587 70 92.9565 70 85Z" fill="#1D5FD1"/>
+<path id="Vector_7" d="M132.5 82.5C132.5 100.449 117.949 115 100 115C82.0507 115 67.5 100.449 67.5 82.5C67.5 64.5507 82.0507 50 100 50C117.949 50 132.5 64.5507 132.5 82.5Z" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" stroke="#0A2621"/>
+<path id="Vector_8" d="M100 131.25V150" stroke-width="17.5" stroke="#0A2621"/>
+</g>
+</svg>

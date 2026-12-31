@@ -1,0 +1,46 @@
+<dialog class="player" aria-labelledby="player-title">
+  <div class="player__bar">
+    <h2 id="player-title"></h2>
+    <button type="button" class="player__close" aria-label="Close">&times;</button>
+  </div>
+  <div class="player__body"></div>
+</dialog>
+
+<script>
+  const dialog = document.querySelector<HTMLDialogElement>('.player')!;
+  const heading = dialog.querySelector('h2')!;
+  const body = dialog.querySelector<HTMLElement>('.player__body')!;
+
+  function open(title: string, content: HTMLElement) {
+    heading.textContent = title;
+    body.replaceChildren(content);
+    dialog.showModal();
+  }
+
+  document.addEventListener('click', (event) => {
+    if (event.ctrlKey || event.metaKey || event.shiftKey) return;
+    const el = (event.target as Element).closest<HTMLElement>('[data-soon], [data-youtube]');
+    if (!el) return;
+    event.preventDefault();
+    const title = el.dataset.title ?? el.textContent!.trim();
+
+    if (el.dataset.youtube) {
+      const frame = document.createElement('iframe');
+      frame.src = `https://www.youtube-nocookie.com/embed/${el.dataset.youtube}?autoplay=1&rel=0`;
+      frame.title = title;
+      frame.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+      // YouTube refuses to play embeds that send no referrer.
+      frame.referrerPolicy = 'strict-origin-when-cross-origin';
+      open(title, frame);
+    } else {
+      const note = document.createElement('p');
+      note.textContent = el.dataset.soon!;
+      open(title, note);
+    }
+  });
+
+  dialog.querySelector('.player__close')!.addEventListener('click', () => dialog.close());
+  dialog.addEventListener('click', (event) => event.target === dialog && dialog.close());
+  // Emptying the dialog also stops the video.
+  dialog.addEventListener('close', () => body.replaceChildren());
+</script>

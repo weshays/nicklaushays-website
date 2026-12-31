@@ -1,0 +1,24 @@
+---
+import { Image } from 'astro:assets';
+import play from '../assets/play.svg?url';
+import type { Video } from '../site';
+interface Props { video: Video; variant?: 'featured' | 'wide' | 'reel'; sizes: string }
+const { video, variant = 'wide', sizes } = Astro.props;
+const { title, youtubeId, instagramUrl, image } = video;
+const href = youtubeId ? `https://www.youtube.com/watch?v=${youtubeId}` : instagramUrl;
+const Tag = href ? 'a' : 'button';
+const attrs = href
+  ? { href, target: '_blank', rel: 'noopener', 'data-youtube': youtubeId }
+  : { type: 'button', 'data-soon': 'This video is coming soon.' };
+---
+<Tag class:list={['video', `video--${variant}`]} data-title={title} {...attrs}>
+  <span class="video__frame">
+    <span class="video__thumb">
+      {image
+        ? <Image src={image} alt="" widths={[320, 480, 700, 960, 1400]} sizes={sizes} />
+        : youtubeId && <img src={`https://i.ytimg.com/vi/${youtubeId}/hqdefault.jpg`} alt="" loading="lazy" />}
+      <span class="video__play"><img src={play} alt="" width="72" height="72" /></span>
+    </span>
+  </span>
+  <span class="video__title">{title}</span>
+</Tag>

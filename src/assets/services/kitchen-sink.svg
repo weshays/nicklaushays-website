@@ -1,0 +1,11 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="200" height="150" viewBox="0 0 200 150" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Icon/Kitchen sink">
+<path id="Vector" d="M120 62.5V27.5C120 22.8587 118.156 18.4075 114.874 15.1256C111.592 11.8437 107.141 10 102.5 10C97.8587 10 93.4075 11.8437 90.1256 15.1256C86.8437 18.4075 85 22.8587 85 27.5V37.5" stroke-width="11.25" stroke-linecap="round" stroke-linejoin="round" stroke="#0A2621"/>
+<path id="Vector_2" d="M120 62.5V27.5C120 22.8587 118.156 18.4075 114.874 15.1256C111.592 11.8437 107.141 10 102.5 10C97.8587 10 93.4075 11.8437 90.1256 15.1256C86.8437 18.4075 85 22.8587 85 27.5V37.5" stroke-width="3.75" stroke-linecap="round" stroke="white"/>
+<path id="Vector_3" d="M85 47.5V70" stroke-width="6.25" stroke-linecap="round" stroke="#1D5FD1"/>
+<path id="Vector_4" d="M30 70H170V110C170 113.315 168.683 116.495 166.339 118.839C163.995 121.183 160.815 122.5 157.5 122.5H42.5C39.1848 122.5 36.0054 121.183 33.6612 118.839C31.317 116.495 30 113.315 30 110V70Z" fill="white" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" stroke="#0A2621"/>
+<path id="Vector_5" d="M100 72.5V120" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" stroke="#0A2621"/>
+<path id="Vector_6" d="M180 60H20C17.2386 60 15 62.2386 15 65V68.75C15 71.5114 17.2386 73.75 20 73.75H180C182.761 73.75 185 71.5114 185 68.75V65C185 62.2386 182.761 60 180 60Z" fill="#A9DCC6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" stroke="#0A2621"/>
+<path id="Vector_7" d="M100 122.5V150" stroke-width="17.5" stroke="#0A2621"/>
+</g>
+</svg>

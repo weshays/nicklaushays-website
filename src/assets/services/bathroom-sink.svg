@@ -1,0 +1,10 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="200" height="150" viewBox="0 0 200 150" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Icon/Bathroom sink">
+<path id="Vector" d="M100 50V30H80V37.5" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" stroke="#0A2621"/>
+<path id="Vector_2" d="M72.5 53.75C75.9518 53.75 78.75 50.9518 78.75 47.5C78.75 44.0482 75.9518 41.25 72.5 41.25C69.0482 41.25 66.25 44.0482 66.25 47.5C66.25 50.9518 69.0482 53.75 72.5 53.75Z" fill="#CF2F25" stroke-width="3.75" stroke-linecap="round" stroke-linejoin="round" stroke="#0A2621"/>
+<path id="Vector_3" d="M127.5 53.75C130.952 53.75 133.75 50.9518 133.75 47.5C133.75 44.0482 130.952 41.25 127.5 41.25C124.048 41.25 121.25 44.0482 121.25 47.5C121.25 50.9518 124.048 53.75 127.5 53.75Z" fill="#1D5FD1" stroke-width="3.75" stroke-linecap="round" stroke-linejoin="round" stroke="#0A2621"/>
+<path id="Vector_4" d="M37.5 65H162.5C160 97.5 135 112.5 115 112.5H85C65 112.5 40 97.5 37.5 65Z" fill="white" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" stroke="#0A2621"/>
+<path id="Vector_5" d="M168.75 55H31.25C27.7982 55 25 57.7982 25 61.25V62.5C25 65.9518 27.7982 68.75 31.25 68.75H168.75C172.202 68.75 175 65.9518 175 62.5V61.25C175 57.7982 172.202 55 168.75 55Z" fill="#A9DCC6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" stroke="#0A2621"/>
+<path id="Vector_6" d="M100 113.75V150" stroke-width="17.5" stroke="#0A2621"/>
+</g>
+</svg>

@@ -1,0 +1,11 @@
+---
+import onLight from '../assets/logo-mark-on-light.svg?url';
+import onDark from '../assets/logo-mark-on-dark.svg?url';
+import { site } from '../site';
+interface Props { dark?: boolean }
+const { dark = false } = Astro.props;
+---
+<a class:list={['logo', { 'logo--dark': dark }]} href="#top">
+  <img src={dark ? onDark : onLight} alt="" width="60" height="60" />
+  <span>{site.name}</span>
+</a>

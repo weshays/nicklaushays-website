@@ -1,0 +1,10 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="200" height="150" viewBox="0 0 200 150" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Icon/Shower">
+<path id="Vector" d="M45 122.5V22.5C45 19.1848 46.317 16.0054 48.6612 13.6612C51.0054 11.317 54.1848 10 57.5 10H92.5C95.8152 10 98.9946 11.317 101.339 13.6612C103.683 16.0054 105 19.1848 105 22.5V30" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" stroke="#0A2621"/>
+<path id="Vector_2" d="M82.5 45C82.5 40.6902 84.8705 36.557 89.0901 33.5095C93.3097 30.462 99.0326 28.75 105 28.75C110.967 28.75 116.69 30.462 120.91 33.5095C125.129 36.557 127.5 40.6902 127.5 45H82.5Z" fill="#A9DCC6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" stroke="#0A2621"/>
+<path id="Vector_3" d="M90 57.5L85 75M105 57.5V77.5M120 57.5L125 75M87.5 87.5L83.75 100M105 90V105M122.5 87.5L126.25 100" stroke-width="5" stroke-linecap="round" stroke="#1D5FD1"/>
+<path id="Vector_4" d="M45 81.25C49.8325 81.25 53.75 77.3325 53.75 72.5C53.75 67.6675 49.8325 63.75 45 63.75C40.1675 63.75 36.25 67.6675 36.25 72.5C36.25 77.3325 40.1675 81.25 45 81.25Z" fill="#CF2F25" stroke-width="3.75" stroke-linecap="round" stroke-linejoin="round" stroke="#0A2621"/>
+<path id="Vector_5" d="M25 117.5H175V130C175 131.326 174.473 132.598 173.536 133.536C172.598 134.473 171.326 135 170 135H30C28.6739 135 27.4021 134.473 26.4645 133.536C25.5268 132.598 25 131.326 25 130V117.5Z" fill="white" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" stroke="#0A2621"/>
+<path id="Vector_6" d="M100 135V150" stroke-width="17.5" stroke="#0A2621"/>
+</g>
+</svg>

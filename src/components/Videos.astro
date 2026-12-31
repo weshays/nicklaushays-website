@@ -1,0 +1,34 @@
+---
+import SocialLink from './SocialLink.astro';
+import VideoCard from './VideoCard.astro';
+import { reels, site, videos } from '../site';
+const [featured, ...more] = videos;
+---
+<section class="videos" id="videos">
+  <div class="wrap">
+    <div class="split-head">
+      <h2>Watch Nick work</h2>
+      <p class="lead wide-only">Real drains, start to finish. Full jobs are on YouTube and the quick ones are on Instagram.</p>
+      <p class="lead narrow-only">Full jobs are on YouTube. The quick ones are on Instagram.</p>
+    </div>
+
+    <div class="videos__grid">
+      <VideoCard video={featured} variant="featured" sizes="(min-width: 1440px) 820px, (min-width: 900px) 58vw, 92vw" />
+      <div class="videos__more">
+        {more.map((video) => <VideoCard video={video} sizes="(min-width: 1440px) 412px, (min-width: 900px) 29vw, (min-width: 600px) 46vw, 92vw" />)}
+      </div>
+    </div>
+    <SocialLink class="button button--mint" href={site.youtube} soon="Nick is getting his YouTube channel ready. Check back soon.">See all videos on YouTube</SocialLink>
+
+    <div class="reels__head">
+      <h2 class="h2--small">Quick ones from Instagram</h2>
+      <SocialLink class="button button--mint" href={site.instagram} soon="Nick is getting his Instagram ready. Check back soon.">Follow Nick on Instagram</SocialLink>
+    </div>
+    <ul class="reels">
+      {reels.map((video) => (
+        <li><VideoCard video={video} variant="reel" sizes="(min-width: 1440px) 302px, (min-width: 900px) 22vw, 220px" /></li>
+      ))}
+    </ul>
+    <SocialLink class="button button--mint reels__follow" href={site.instagram} soon="Nick is getting his Instagram ready. Check back soon.">Follow Nick on Instagram</SocialLink>
+  </div>
+</section>

@@ -1,0 +1,12 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="200" height="150" viewBox="0 0 200 150" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Icon/Bathtub">
+<path id="Vector" d="M152.5 62.5V30C152.5 26.6848 151.183 23.5054 148.839 21.1612C146.495 18.817 143.315 17.5 140 17.5C136.685 17.5 133.505 18.817 131.161 21.1612C128.817 23.5054 127.5 26.6848 127.5 30V35" stroke-width="8.75" stroke-linecap="round" stroke-linejoin="round" stroke="#0A2621"/>
+<path id="Vector_2" d="M22.5 65H177.5V85C177.5 94.2826 173.813 103.185 167.249 109.749C160.685 116.313 151.783 120 142.5 120H57.5C48.2174 120 39.315 116.313 32.7513 109.749C26.1875 103.185 22.5 94.2826 22.5 85V65Z" fill="white" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" stroke="#0A2621"/>
+<path id="Vector_3" d="M181.25 57.5H18.75C15.2982 57.5 12.5 60.2982 12.5 63.75V65C12.5 68.4518 15.2982 71.25 18.75 71.25H181.25C184.702 71.25 187.5 68.4518 187.5 65V63.75C187.5 60.2982 184.702 57.5 181.25 57.5Z" fill="#A9DCC6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" stroke="#0A2621"/>
+<path id="Vector_4" d="M50 120L43.75 132.5M150 120L156.25 132.5" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" stroke="#0A2621"/>
+<path id="Vector_5" d="M52.5 52.5C56.6421 52.5 60 49.1421 60 45C60 40.8579 56.6421 37.5 52.5 37.5C48.3579 37.5 45 40.8579 45 45C45 49.1421 48.3579 52.5 52.5 52.5Z" fill="white" stroke-width="3.75" stroke-linecap="round" stroke-linejoin="round" stroke="#0A2621"/>
+<path id="Vector_6" d="M70 47.5C75.5228 47.5 80 43.0228 80 37.5C80 31.9772 75.5228 27.5 70 27.5C64.4772 27.5 60 31.9772 60 37.5C60 43.0228 64.4772 47.5 70 47.5Z" fill="white" stroke-width="3.75" stroke-linecap="round" stroke-linejoin="round" stroke="#0A2621"/>
+<path id="Vector_7" d="M87.5 52.5C90.9518 52.5 93.75 49.7018 93.75 46.25C93.75 42.7982 90.9518 40 87.5 40C84.0482 40 81.25 42.7982 81.25 46.25C81.25 49.7018 84.0482 52.5 87.5 52.5Z" fill="white" stroke-width="3.75" stroke-linecap="round" stroke-linejoin="round" stroke="#0A2621"/>
+<path id="Vector_8" d="M100 121.25V150" stroke-width="17.5" stroke="#0A2621"/>
+</g>
+</svg>
